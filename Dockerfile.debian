@@ -555,9 +555,6 @@ RUN \
 # Add FS overlay
 COPY overlay /
 
-# download steam package to speed up installation
-RUN export PREINSTALL_STEAM_PACKAGE=true && /usr/bin/install_steam_pkg.sh
-
 # Set display environment variables
 ENV \
     DISPLAY_CDEPTH="24" \
