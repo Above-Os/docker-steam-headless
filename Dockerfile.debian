@@ -467,10 +467,10 @@ RUN \
 RUN \        
     echo "**** Install Steam ****" \
         && apt-get install -y --no-install-recommends \
-            steam-libs-i386=1:1.0.0.83~ds-3 \
-            steam-libs:amd64=1:1.0.0.83~ds-3 \
-            steam-libs:i386=1:1.0.0.83~ds-3 \
-            steam-installer=1:1.0.0.83~ds-3 \
+            steam-libs-i386=1:1.0.0.87~ds-3 \
+            steam-libs:amd64=1:1.0.0.87~ds-3 \
+            steam-libs:i386=1:1.0.0.87~ds-3 \
+            steam-installer=1:1.0.0.87~ds-3 \
             gamescope \
             mangohud \
             mangohud:i386 \
