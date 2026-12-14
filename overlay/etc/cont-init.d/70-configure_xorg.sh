@@ -52,7 +52,7 @@ function configure_nvidia_x_server {
     # Disable some mode validation checks. NoMaxPClkCheck stays enabled so that a
     # mode exceeding the head's physical pixel clock is rejected rather than
     # programmed, which would wedge the display engine until the host reboots.
-    sed -i '/Driver\s\+"nvidia"/a\    Option         "ModeValidation" "NoEdidMaxPClkCheck, NoMaxSizeCheck, NoHorizSyncCheck, NoVertRefreshCheck, NoVirtualSizeCheck, NoTotalSizeCheck, NoDualLinkDVICheck, NoDisplayPortBandwidthCheck, AllowNon3DVisionModes, AllowNonHDMI3DModes, AllowNonEdidModes, NoEdidHDMI2Check"' /etc/X11/xorg.conf
+    sed -i '/Driver\s\+"nvidia"/a\    Option         "ModeValidation" "NoEdidMaxPClkCheck, NoMaxSizeCheck, NoHorizSyncCheck, NoVertRefreshCheck, NoVirtualSizeCheck, NoTotalSizeCheck, NoDualLinkDVICheck, NoDisplayPortBandwidthCheck, AllowNon3DVisionModes, AllowNonHDMI3DModes, NoEdidHDMI2Check"' /etc/X11/xorg.conf
     # Configure the default modeline
     sed -i '/Section\s\+"Monitor"/a\    '"${MODELINE}" /etc/X11/xorg.conf
     # Prevent interference between GPUs
